@@ -26,22 +26,16 @@ const values = [
 
 const team = [
   {
-    name: "Carlos Ramírez",
+    name: "Joel Garcia",
     role: "Fundador & Tatuador Principal",
-    image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop",
+    image: "https://scontent.fgdl3-1.fna.fbcdn.net/v/t39.30808-6/467843900_3868524290102241_1482705475017132255_n.jpg?_nc_cat=108&ccb=1-7&_nc_sid=1d70fc&_nc_ohc=_VyjVt68laAQ7kNvwGCbpYq&_nc_oc=AdoKzy63gqvy3bWg5DtCxTR2TFV8n3eA062HmojdjDmujVkKl6BGes21F-kz36YHdv09IEZaiEpDC1bsDmvikQNG&_nc_zt=23&_nc_ht=scontent.fgdl3-1.fna&_nc_gid=2jiXRlW-32BlWaRIwU8FTw&_nc_ss=7b2a8&oh=00_Af4oIgTPCK9spWNs-gWKhAVYNp_P6eCfaZYenFkC1S_CFg&oe=6A0329A2",
     specialties: ["Realismo", "Black & Grey", "Retratos"],
   },
   {
-    name: "María González",
+    name: "Liliana Garcia",
     role: "Artista de Piercings",
-    image: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&h=400&fit=crop",
+    image: "https://scontent.fgdl10-1.fna.fbcdn.net/v/t39.30808-6/493988674_9791055607627605_728182739843566914_n.jpg?stp=cp6_dst-jpg_tt6&_nc_cat=104&ccb=1-7&_nc_sid=53a332&_nc_ohc=zp84sovuiX0Q7kNvwESgPVz&_nc_oc=Ado4aVNFbGn_G-oGLbyNZKez-lb8XVIHNqZ3nepXK6BiWF_yVmJNuuITEQKzWjegPUDTHaiF0_celUanlN-Z7uC4&_nc_zt=23&_nc_ht=scontent.fgdl10-1.fna&_nc_gid=vnnlV9aoZwDt_PWUJc0a4g&_nc_ss=7b2a8&oh=00_Af7t875WCcWpGhWm036T-8tN7rMwsAWQpp9uApdqHEju1w&oe=6A032B4A",
     specialties: ["Piercings Faciales", "Dermal", "Joyería"],
-  },
-  {
-    name: "Diego Torres",
-    role: "Tatuador",
-    image: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=400&h=400&fit=crop",
-    specialties: ["Old School", "Neo Traditional", "Color"],
   },
 ]
 
