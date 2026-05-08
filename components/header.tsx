@@ -2,6 +2,7 @@
 
 import { useState } from "react"
 import Link from "next/link"
+import Image from "next/image"
 import { usePathname } from "next/navigation"
 import { Menu } from "lucide-react"
 import { Button } from "@/components/ui/button"
@@ -27,7 +28,14 @@ export function Header() {
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-16 md:h-20">
           {/* Logo */}
-          <Link href="/" className="flex items-center gap-2">
+          <Link href="/" className="flex items-center gap-3">
+            <Image 
+              src="/images/logo.jpg" 
+              alt="CHAPALAINK Logo" 
+              width={48} 
+              height={48} 
+              className="rounded-full"
+            />
             <span className="text-2xl md:text-3xl font-bold tracking-tighter">
               CHAPALA<span className="text-primary">INK</span>
             </span>

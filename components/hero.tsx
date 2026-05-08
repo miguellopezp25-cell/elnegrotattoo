@@ -1,12 +1,24 @@
 import Link from "next/link"
+import Image from "next/image"
 import { Button } from "@/components/ui/button"
 import { ArrowRight, Sparkles } from "lucide-react"
 
 export function Hero() {
   return (
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-16">
-      {/* Background gradient */}
-      <div className="absolute inset-0 bg-gradient-to-b from-background via-background to-card" />
+      {/* Background Image */}
+      <div className="absolute inset-0">
+        <Image
+          src="/images/hero-bg.jpg"
+          alt="Estudio de tatuajes"
+          fill
+          className="object-cover opacity-30"
+          priority
+        />
+      </div>
+      
+      {/* Background gradient overlay */}
+      <div className="absolute inset-0 bg-gradient-to-b from-background/80 via-background/60 to-background" />
       
       {/* Animated background elements */}
       <div className="absolute inset-0 overflow-hidden">
@@ -16,6 +28,17 @@ export function Hero() {
 
       <div className="relative z-10 container mx-auto px-4 text-center">
         <div className="max-w-5xl mx-auto">
+          {/* Logo */}
+          <div className="mb-8">
+            <Image
+              src="/images/logo.jpg"
+              alt="CHAPALAINK Logo"
+              width={120}
+              height={120}
+              className="mx-auto rounded-full border-4 border-primary/50 shadow-2xl shadow-primary/20"
+            />
+          </div>
+
           {/* Badge */}
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 border border-primary/20 text-primary mb-8">
             <Sparkles className="w-4 h-4" />
